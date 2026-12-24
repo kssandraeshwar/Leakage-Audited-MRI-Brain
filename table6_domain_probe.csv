@@ -1,0 +1,5 @@
+model,domain_probe_acc_mean,sd
+ERM|A,0.6727,0.0070
+DANN-UDA|A>B,0.6649,0.0047
+ERM|B,0.6906,0.0120
+DANN-UDA|B>A,0.6845,0.0249
